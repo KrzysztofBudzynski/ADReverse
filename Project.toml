@@ -1,0 +1,11 @@
+name = "ADReverse"
+uuid = "cf01bec8-046c-42b9-9e26-da266ab7149e"
+authors = ["Krzysztof Budzyński <krzbudzynski@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+NPZ = "15e1cf62-19b3-5cfa-8e77-841668bca605"
+
+[compat]
+NPZ = "0.4.3"

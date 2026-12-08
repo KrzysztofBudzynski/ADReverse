@@ -1,0 +1,7 @@
+/data/
+*.jld2
+*.Rhistory
+.ipynb_checkpoints/
+Untitled.ipynb
+*.pdf
+__pycache__/
